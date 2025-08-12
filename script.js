@@ -1,4 +1,3 @@
-// Scroll suave para todas as âncoras internas da sidebar
 document.querySelectorAll('.sidebar a[href^="#"]').forEach((link) => {
   link.addEventListener("click", function (e) {
     const targetId = this.getAttribute("href").substring(1);
@@ -6,8 +5,7 @@ document.querySelectorAll('.sidebar a[href^="#"]').forEach((link) => {
     if (target) {
       e.preventDefault();
       target.scrollIntoView({ behavior: "smooth" });
-      // Fechar sidebar se estiver aberta
-      if (typeof closeSidebar === "function") closeSidebar();
+if (typeof closeSidebar === "function") closeSidebar();
     }
   });
 });
@@ -84,3 +82,4 @@ function closeProjetoPopup() {
   document.getElementById("projeto-popup").style.display = "none";
   overlay.classList.remove("active");
 }
+
