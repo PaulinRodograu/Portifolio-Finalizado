@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portifólio</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="stylesheet" type="text/css" href="Sidebar.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <button id="sidebarToggle" class="sidebar-btn"></button>
+    <div id="overlay" class="overlay"></div>
+    <div id="sidebar" class="sidebar">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div id=""></div>
+    <div class="container">
+      <a href="https://github.com/PaulinRodograu" target="_blank">
+        <img
+          src="Img/PFPport.jpg"
+          alt="Minha foto"
+          class="profile-photo"
+          draggable="false"
+        />
+      </a>
+      <div class="main-text">
+        <h6>👋🏼 Hello, World!</h6>
+        <h1>Bem-vindo ao meu Portfólio</h1>
+        <p>Este é um espaço para mostrar meus projetos e habilidades.</p>
+      </div>
+    </div>
+    <section class="section-light" id="sobre">
+      <div class="section-content section-flex">
+        <div class="sobre-mim quadro">
+          <h2>Sobre Mim</h2>
+          <p>
+            Sou <strong>Paulo Roberto Duarte Freitas</strong>, mais conhecido
+            como <strong>Paulão</strong>, estudante de Desenvolvimento Web e
+            concluinte do 3º ano do Ensino Médio. Tenho certificação de
+            excelência no curso <strong>CCNAv7</strong> pelo Senai e destaque em
+            desempenho com badge oficial. Tenho conhecimento em
+            <strong>Redes, Switches e Roteadores</strong>, além de certificações
+            em <strong>HTML, CSS e JavaScript.</strong> Fui aprovado em ampla
+            concorrência no IFSP e atualmente também faço
+            <strong>pré-vestibular na USP.</strong> Me destaco pela
+            <strong
+              >organização nos códigos, liderança em equipe e pela facilidade em
+              aprender novas tecnologias.</strong
+            >
+          </p>
+        </div>
+        <div class="minhas-capacidades quadro">
+          <h2>Minhas capacidades</h2>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <img
+                src="Img/logo-certificado-ccna.png"
+                alt="CCNAv7"
+                draggable="false"
+              />
+              <span><strong>CCNAv7</strong></span>
+            </div>
+            <div class="skill-item">
+              <img src="Img/html5_23329.png" alt="HTML5" draggable="false" />
+              <span><strong>HTML5</strong></span>
+            </div>
+            <div class="skill-item">
+              <img
+                src="Img/file_type_css_icon_130661.png"
+                alt="CSS3"
+                draggable="false"
+              />
+              <span><strong>CSS3</strong></span>
+            </div>
+            <div class="skill-item">
+              <img
+                src="Img/file_type_js_official_icon_130509.png"
+                alt="JavaScript"
+                draggable="false"
+              />
+              <span><strong>JavaScript</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="projetos-section" id="projetos">
+      <div class="section-content">
+        <div class="projetos-destaque quadro">
+          <h2>Projetos em Destaque</h2>
+          <div class="projetos-grid">
+            <div class="projeto-item">
+              <a
+                href="https://github.com/PaulinRodograu/Playlist-Projeto-Alura"
+                target="_blank"
+              >
+                <img
+                  src="Img/playlist.png"
+                  alt="Preview Playlist Projeto Alura"
+                  class="projeto-thumb"
+                />
+                <h3>Playlist Projeto Alura</h3>
+                <p>
+                  Um site contendo minhas músicas favoritas, desenvolvido como
+                  projeto de estudo.
+                </p>
+              </a>
+            </div>
+            <div class="projeto-item">
+              <a
+                href="https://github.com/PaulinRodograu/Repositorio-Digital"
+                target="_blank"
+              >
+                <img
+                  src="Img/repositorio.png"
+                  alt="Preview Repositório Digital"
+                  class="projeto-thumb"
+                />
+                <h3>Repositório Digital</h3>
+                <p>
+                  Repositório de informações sobre o tema de redação
+                  "capacitismo".
+                </p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div id="skill-popup" class="popup" style="display: none">
+      <div class="popup-content">
+        <span id="popup-close" class="popup-close"></span>
+        <p id="popup-text"></p>
+      </div>
+    </div>
+    <div id="projeto-popup" class="popup" style="display: none">
+      <div
+        class="popup-content"
+        style="max-width: 480px; min-width: 320px; padding: 32px 24px"
+      >
+        <span id="projeto-popup-close" class="popup-close">&times;</span>
+        <a
+          id="projeto-popup-link"
+          href="#"
+          target="_blank"
+          style="
+            word-break: break-all;
+            font-size: 1.3em;
+            font-weight: 600;
+            text-decoration: underline;
+            color: #1c1c1c;
+            margin-bottom: 18px;
+            display: inline-block;
+          "
+        ></a>
+        <img
+          id="projeto-popup-img"
+          src=""
+          alt="Preview Projeto"
+          style="
+            width: 320px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 14px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+          "
+        />
+        <p id="projeto-popup-desc" style="font-size: 1.15em"></p>
+      </div>
+    </div>
+    <footer class="footer" id="contato">
+      <div class="footer-content">
+        <span>&copy; 2025 Paulo Roberto Duarte Freitas</span>
+        <a
+          href="https://github.com/PaulinRodograu"
+          target="_blank"
+          class="footer-link"
+        >
+          <img
+            src="Img/github-mark-white.png"
+            alt="GitHub"
+            class="footer-icon"
+          />
+          /PaulinRodograu
+        </a>
+        <span class="footer-discord">
+          <img
+            src="Img/discord-mark-white.png"
+            alt="Discord"
+            class="footer-icon"
+          />
+          lich_bane.
+        </span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
